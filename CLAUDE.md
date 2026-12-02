@@ -53,9 +53,8 @@ Canlı ortam bir Hetzner sunucusunda Docker ile çalışır:
 `*.backup` dosyaları (Dockerfile, docker-compose.yml, nginx.conf) eski GCP dönemi
 yapılandırmasının yedekleridir; build'de kullanılmazlar.
 
-`.github/workflows/build-and-deploy.yml` hâlâ `main`'e her push'ta imajı Google Artifact
-Registry'ye gönderip Cloud Run'a deploy etmeye çalışan eski iş akışıdır. Dağıtımla ilgili
-bir değişiklik yaparken bunu hesaba kat.
+Depoda CI/CD iş akışı yok; `main`'e push otomatik deploy tetiklemez. Dağıtım sunucuda
+elle yapılır (eski GCP/Cloud Run iş akışı kaldırıldı).
 
 ## Çalışma kuralları
 
