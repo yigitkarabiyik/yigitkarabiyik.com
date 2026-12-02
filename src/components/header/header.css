@@ -1,6 +1,6 @@
 header {
-    height: 100vh;
-    padding-top: 7rem;
+    min-height: 100vh;
+    padding-top: 5rem;
     overflow: hidden;
 }
 
@@ -8,6 +8,9 @@ header {
     text-align: center;
     height: 100%;
     position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 /* ============ CTA ================= */
@@ -16,6 +19,7 @@ header {
     display: flex;
     gap: 1.2rem;
     justify-content: center;
+    flex-wrap: wrap;
 }
 
 /* ============ HEADER SOCIALS ================= */
@@ -42,10 +46,9 @@ header {
 .me {
     background: linear-gradient(var(--color-primary), transparent);
     width: 22rem;
+    max-width: 90%;
     height: 30rem;
-    position: absolute;
-    left: calc(50% - 11rem);
-    margin-top: 4rem;
+    margin: 4rem auto 0;
     border-radius: 12rem 12rem 0 0;
     overflow: hidden;
     padding: 5rem 1.5rem 1.5rem 1.5rem;
@@ -64,19 +67,35 @@ header {
 
 /* ============ MEDIA QUERIES (MEDIUM DEVICES) ================ */
 @media screen and (max-width: 1024px) {
-    .header {
-        height: 68vh;
+    header {
+        height: auto;
+        min-height: 80vh;
     }
 }
 
 /* ============ MEDIA QUERIES (SMALL DEVICES) ================ */
-@media screen and (max-width: 600px) {
-    .header {
-        height: 100vh;
-    }
-
+@media screen and (max-width: 768px) {
     .header__socials,
     .scroll__down {
-        display: none
+        display: none;
+    }
+
+    .me {
+        width: 18rem;
+        height: 25rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        height: auto;
+        min-height: 100vh;
+        padding-top: 3rem;
+    }
+
+    .me {
+        width: 15rem;
+        height: 22rem;
+        margin-top: 2rem;
     }
 }
