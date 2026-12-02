@@ -1,12 +1,7 @@
-version: '3.8'
 services:
-
-  frontend:
-    build:
-      context: ./
-      dockerfile: Dockerfile
+  test-portfolio:
+    build: .
+    container_name: portfolio
+    restart: unless-stopped
     ports:
-      - "80:80"
-    volumes:
-      - ./:/app
-      - /app/node_modules
+      - "127.0.0.1:3001:80"

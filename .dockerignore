@@ -1,1 +1,7 @@
 node_modules
+build
+.git
+.github
+npm-debug.log
+.env
+.env.*

@@ -26,7 +26,7 @@
 
 .about__cards {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     gap: 1.5rem;
 }
 
@@ -60,6 +60,11 @@
     color: var(--color-light);
 }
 
+.about__content {
+    display: flex;
+    flex-direction: column;
+}
+
 .about__content p {
     margin: 2rem 0 2.6rem;
     color: var(--color-light);
@@ -83,22 +88,43 @@
 }
 
 /* ============ MEDIA QUERIES (SMALL DEVICES) ================ */
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 768px) {
     .about__me {
-        width: 50%;
-        margin: 0auto 3rem;
+        width: 60%;
     }
 
     .about__cards {
         grid-template-columns: 1fr 1fr;
         gap: 1rem;
     }
+}
 
-    .about_content {
+@media screen and (max-width: 600px) {
+    .about__me {
+        width: 70%;
+        margin: 0 auto 3rem;
+    }
+
+    .about__cards {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.8rem;
+    }
+
+    .about__content {
         text-align: center;
     }
 
     .about__content p {
         margin: 1.5rem 0;
+    }
+
+    .about__content .btn {
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .about__cards {
+        grid-template-columns: 1fr;
     }
 }
