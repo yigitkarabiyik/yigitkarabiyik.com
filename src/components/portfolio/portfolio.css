@@ -10,6 +10,9 @@
     border-radius: 2rem;
     border: 1px solid transparent;
     transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 .portfolio__item:hover {
@@ -24,12 +27,14 @@
 
 .portfolio__item h3 {
     margin: 1.2rem 0 2rem;
+    flex-grow: 1;
 }
 
 .portfolio__item-cta {
     display: flex;
     gap: 1rem;
     margin-bottom: 1rem;
+    flex-wrap: wrap;
 }
 
 /* ============ MEDIA QUERIES (MEDIUM DEVICES) ================ */
@@ -41,9 +46,25 @@
 }
 
 /* ============ MEDIA QUERIES (SMALL DEVICES) ================ */
+@media screen and (max-width: 768px) {
+    .portfolio__container {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    .portfolio__item h3 {
+        font-size: 1.1rem;
+        margin: 1rem 0 1.5rem;
+    }
+}
+
 @media screen and (max-width: 600px) {
     .portfolio__container {
         grid-template-columns: 1fr;
         gap: 1rem;
+    }
+
+    .portfolio__item {
+        padding: 1rem;
     }
 }

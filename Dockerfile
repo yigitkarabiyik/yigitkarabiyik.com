@@ -1,23 +1,16 @@
-# React Dockerfile
-FROM node:16
+FROM node:20-alpine AS builder
 
-# Çalışma dizinini ayarla
 WORKDIR /app
 
-# Install app dependencies
 COPY package*.json ./
-RUN npm install
+RUN npm ci
 
-# Uygulama kodunu kopyala
 COPY . .
+RUN npm run build
 
-# Build the app for production
-#RUN npm run build
+FROM nginx:alpine
 
-# Serve the app using serve
-#RUN npm install -g serve
-#CMD [ "server", "-s", "build", "-l", "80"]
+COPY nginx/nginx.conf /etc/nginx/conf.d/default.conf
+COPY --from=builder /app/build /usr/share/nginx/html
 
-EXPOSE 3000
-
-CMD [ "npm", "start" ]
+EXPOSE 80
