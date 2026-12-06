@@ -1,7 +1,7 @@
 import React from 'react'
 import './contact.css'
 import { MdOutlineMail } from 'react-icons/md'
-import { BsLinkedin, BsWhatsapp } from 'react-icons/bs'
+import { BsLinkedin } from 'react-icons/bs'
 
 const Contact = () => {
     return (
@@ -15,13 +15,13 @@ const Contact = () => {
                         <MdOutlineMail className="contact__option-icon" />
                         <h4>Email</h4>
                         <h5>yigitkarabiyik8@gmail.com</h5>
-                        <a href="mailto:yigitkarabiyik8@gmail" target="_blank">Send a message</a>
+                        <a href="mailto:yigitkarabiyik8@gmail" target="_blank" rel="noreferrer">Send a message</a>
                     </article>
                     <article className="contact__option">
                         <BsLinkedin className="contact__option-icon" />
                         <h4>Linkedin</h4>
                         <h5>yigitkarabiyik</h5>
-                        <a href="https://linkedin.com/in/yigit-karabiyik" target="_blank">My profile</a>
+                        <a href="https://linkedin.com/in/yigit-karabiyik" target="_blank" rel="noreferrer">My profile</a>
                     </article>
                 </div>
                 <form action="">

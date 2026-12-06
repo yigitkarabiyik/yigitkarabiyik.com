@@ -7,7 +7,7 @@ import { IoLogoTwitter } from 'react-icons/io'
 const Footer = () => {
     return (
         <footer>
-            <a href="#" className="footer__logo">YIGIT KARABIYIK</a>
+            <a href="#home" className="footer__logo">YIGIT KARABIYIK</a>
 
             <ul className="permalinks">
                 <li href="#">Home</li>
