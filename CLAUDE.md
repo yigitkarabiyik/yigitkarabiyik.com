@@ -23,8 +23,10 @@ npm start         # geliştirme sunucusu, http://localhost:3000
 npm run build     # production build -> build/
 ```
 
-`CI=true` ortamında CRA uyarıları hata sayar; yerelde uyarılı bir build'i denemek için
-`CI=false npm run build` kullanılabilir. Projede anlamlı bir test paketi yok.
+Kod ESLint uyarısı vermeden derlenir; derleme için düz `npm run build` yeterlidir,
+`CI=false` gerekmez. `CI=true` ortamında CRA uyarıları hata saydığından yeni bir uyarı
+derlemeyi durdurur: uyarıyı `eslint-disable` ile susturmak yerine kodda düzelt ve
+`CI=true npm run build` ile kontrol et. Projede anlamlı bir test paketi yok.
 
 ## Navigasyon kuralı
 

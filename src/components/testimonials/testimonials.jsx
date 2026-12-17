@@ -18,34 +18,34 @@ const data = [
     {
         avatar: AVTR1,
         name: 'Jhone Doe 1',
-        review: 'Lorem ipsum dolor sit amet consectetur adipisicing elit.\
-            Laudantium dolor nam, officiis iusto eius quas, nesciunt saepe\
-            porro in officia rem provident dicta labore a dolorem harum,\
-            explicabo ipsam pariatur!'
+        review: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. ' +
+            'Laudantium dolor nam, officiis iusto eius quas, nesciunt saepe ' +
+            'porro in officia rem provident dicta labore a dolorem harum, ' +
+            'explicabo ipsam pariatur!'
     },
     {
         avatar: AVTR2,
         name: 'Jhone Doe 2',
-        review: 'Lorem ipsum dolor sit amet consectetur adipisicing elit.\
-            Laudantium dolor nam, officiis iusto eius quas, nesciunt saepe\
-            porro in officia rem provident dicta labore a dolorem harum,\
-            explicabo ipsam pariatur!'
+        review: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. ' +
+            'Laudantium dolor nam, officiis iusto eius quas, nesciunt saepe ' +
+            'porro in officia rem provident dicta labore a dolorem harum, ' +
+            'explicabo ipsam pariatur!'
     },
     {
         avatar: AVTR3,
         name: 'Jhone Doe 3',
-        review: 'Lorem ipsum dolor sit amet consectetur adipisicing elit.\
-            Laudantium dolor nam, officiis iusto eius quas, nesciunt saepe\
-            porro in officia rem provident dicta labore a dolorem harum,\
-            explicabo ipsam pariatur!'
+        review: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. ' +
+            'Laudantium dolor nam, officiis iusto eius quas, nesciunt saepe ' +
+            'porro in officia rem provident dicta labore a dolorem harum, ' +
+            'explicabo ipsam pariatur!'
     },
     {
         avatar: AVTR4,
         name: 'Jhone Doe 4',
-        review: 'Lorem ipsum dolor sit amet consectetur adipisicing elit.\
-            Laudantium dolor nam, officiis iusto eius quas, nesciunt saepe\
-            porro in officia rem provident dicta labore a dolorem harum,\
-            explicabo ipsam pariatur!'
+        review: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. ' +
+            'Laudantium dolor nam, officiis iusto eius quas, nesciunt saepe ' +
+            'porro in officia rem provident dicta labore a dolorem harum, ' +
+            'explicabo ipsam pariatur!'
     },
 ]
 
